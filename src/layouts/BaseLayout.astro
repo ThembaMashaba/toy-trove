@@ -1,6 +1,6 @@
 ---
 import "../styles/global.css";
-const { title = "Toy Trove | Discover the fun. Love the price.", description = "Affordable toys and fun finds for South African families." } = Astro.props;
+const { title = "The Toy Market | Discover the fun. Love the price.", description = "Affordable toys, games and fun finds for South African families." } = Astro.props;
 ---
 <!doctype html>
 <html lang="en-ZA">
@@ -13,9 +13,9 @@ const { title = "Toy Trove | Discover the fun. Love the price.", description = "
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="/" aria-label="Toy Trove home">
-        <span class="brand-mark">TT</span>
-        <span>Toy<span class="brand-accent">Trove</span><small>DISCOVER THE FUN</small></span>
+      <a class="brand" href="/" aria-label="The Toy Market home">
+        <span class="brand-mark">TM</span>
+        <span>The Toy<span class="brand-accent">Market</span><small>DISCOVER THE FUN</small></span>
       </a>
       <nav aria-label="Main navigation">
         <a href="/">Home</a>
@@ -26,9 +26,9 @@ const { title = "Toy Trove | Discover the fun. Love the price.", description = "
     </header>
     <main><slot /></main>
     <footer class="site-footer">
-      <div><a class="footer-brand" href="/">Toy Trove</a><p>Discover the fun. Love the price.</p></div>
+      <div><a class="footer-brand" href="/">The Toy Market</a><p>Discover the fun. Love the price.</p></div>
       <div class="footer-links"><a href="/about/">About</a><a href="/contact/">Contact</a></div>
-      <small>© {new Date().getFullYear()} Toy Trove. All rights reserved.</small>
+      <small>© {new Date().getFullYear()} The Toy Market. All rights reserved.</small>
     </footer>
   </body>
 </html>

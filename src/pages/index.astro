@@ -1,0 +1,35 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+const categories = ["Building & Construction", "Cars & Vehicles", "Creative & Learning", "Puzzles & Games", "Outdoor Fun", "Soft Toys"];
+const products = [
+  { name: "Mini Pull-Back Car", category: "Cars & Vehicles", price: "R—", tag: "Sample item", emoji: "🏎️" },
+  { name: "Colourful Fidget Toy", category: "Sensory & Fidget", price: "R—", tag: "Sample item", emoji: "🪀" },
+  { name: "Mini Building Set", category: "Building & Construction", price: "R—", tag: "Sample item", emoji: "🧱" }
+];
+---
+<BaseLayout>
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">A LITTLE FUN GOES A LONG WAY</span>
+      <h1>Big smiles.<br /><span>Little prices.</span></h1>
+      <p>Discover playful finds, clever toys and everyday surprises — all in one happy place.</p>
+      <a class="button button-yellow" href="#featured">Explore the toys <span>→</span></a>
+      <div class="hero-note"><span>✦</span> Fun finds for every kind of play</div>
+    </div>
+    <div class="hero-art" aria-label="Illustration of a teddy bear and colourful toy blocks" role="img">
+      <div class="sun-disc"></div><div class="block block-blue">T</div><div class="block block-orange">O</div><div class="block block-yellow">Y</div>
+      <div class="teddy"><div class="ear left"></div><div class="ear right"></div><div class="teddy-head"><i class="eye one"></i><i class="eye two"></i><i class="nose"></i></div><div class="teddy-body"><i></i></div><div class="paw p1"></div><div class="paw p2"></div></div>
+      <span class="sparkle s1">✦</span><span class="sparkle s2">✧</span><span class="sparkle s3">✦</span>
+    </div>
+  </section>
+  <section class="trust-strip"><span>★ Carefully selected finds</span><span>★ Value-focused shopping</span><span>★ Made for happy moments</span></section>
+  <section class="section" id="categories">
+    <div class="section-heading"><div><span class="eyebrow">FIND YOUR FUN</span><h2>Explore our toy world</h2></div><p>A little something for every imagination.</p></div>
+    <div class="category-grid">{categories.map((category, i) => <a class="category-card" href="#featured"><span class="category-icon">{["🧱","🚗","🎨","🧩","🪁","🧸"][i]}</span><strong>{category}</strong><span class="category-arrow">↗</span></a>)}</div>
+  </section>
+  <section class="featured-section" id="featured">
+    <div class="section-heading"><div><span class="eyebrow">A SNEAK PEEK</span><h2>Featured fun</h2></div><span class="sample-label">Preview products · not for sale yet</span></div>
+    <div class="product-grid">{products.map(product => <article class="product-card"><div class="product-art"><span>{product.emoji}</span><small>{product.tag}</small></div><div class="product-info"><span class="product-category">{product.category}</span><h3>{product.name}</h3><strong class="product-price">{product.price}</strong></div></article>)}</div>
+  </section>
+  <section class="promise"><div class="promise-icon">✦</div><div><span class="eyebrow">THE TOY TROVE PROMISE</span><h2>More joy. Less spend.</h2><p>We’re building a place to find delightful toys at prices that make sense. Our store is being prepared — check back soon for the first collection.</p></div><a class="button button-blue" href="/about/">Meet Toy Trove <span>→</span></a></section>
+</BaseLayout>

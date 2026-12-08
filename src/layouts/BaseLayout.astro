@@ -1,0 +1,34 @@
+---
+import "../styles/global.css";
+const { title = "Toy Trove | Discover the fun. Love the price.", description = "Affordable toys and fun finds for South African families." } = Astro.props;
+---
+<!doctype html>
+<html lang="en-ZA">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#1456a0" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Toy Trove home">
+        <span class="brand-mark">TT</span>
+        <span>Toy<span class="brand-accent">Trove</span><small>DISCOVER THE FUN</small></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/about/">About</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <a class="header-cta" href="/#featured">Shop toys <span aria-hidden="true">→</span></a>
+    </header>
+    <main><slot /></main>
+    <footer class="site-footer">
+      <div><a class="footer-brand" href="/">Toy Trove</a><p>Discover the fun. Love the price.</p></div>
+      <div class="footer-links"><a href="/about/">About</a><a href="/contact/">Contact</a></div>
+      <small>© {new Date().getFullYear()} Toy Trove. All rights reserved.</small>
+    </footer>
+  </body>
+</html>
